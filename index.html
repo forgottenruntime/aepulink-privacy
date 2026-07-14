@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AEPU Link — Privacy Policy</title>
+<style>
+  :root {
+    --aepu-blue: #1E73D6;
+    --aepu-green: #0E8A6B;
+    --ink: #1a2230;
+    --muted: #5a6675;
+    --line: #e4e8ee;
+    --bg: #f6f8fb;
+    --card: #ffffff;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.65;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 20px 72px; }
+  header.hero {
+    background: linear-gradient(120deg, var(--aepu-green) 0%, var(--aepu-blue) 100%);
+    color: #fff;
+    padding: 48px 20px 40px;
+    text-align: center;
+  }
+  header.hero .inner { max-width: 760px; margin: 0 auto; }
+  header.hero h1 { margin: 0 0 6px; font-size: 30px; letter-spacing: .2px; }
+  header.hero p { margin: 0; opacity: .92; font-size: 15px; }
+  .badge {
+    display: inline-block; margin-top: 16px; padding: 5px 14px;
+    background: rgba(255,255,255,.16); border: 1px solid rgba(255,255,255,.35);
+    border-radius: 999px; font-size: 13px; font-weight: 600;
+  }
+  main {
+    background: var(--card); margin-top: -24px; border-radius: 14px;
+    box-shadow: 0 8px 30px rgba(20,40,80,.08); padding: 32px 30px;
+  }
+  .summary {
+    border-left: 4px solid var(--aepu-blue);
+    background: #eef4fd; border-radius: 8px;
+    padding: 16px 18px; margin: 0 0 28px; font-weight: 600; color: var(--ink);
+  }
+  h2 {
+    font-size: 19px; margin: 30px 0 8px; padding-top: 8px;
+    color: var(--aepu-green);
+  }
+  h2:first-of-type { margin-top: 6px; }
+  p { margin: 10px 0; }
+  ul { margin: 10px 0; padding-left: 22px; }
+  li { margin: 7px 0; }
+  code {
+    background: #eef1f5; padding: 1px 6px; border-radius: 5px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: .92em;
+  }
+  a { color: var(--aepu-blue); }
+  .contact {
+    margin-top: 30px; padding: 18px 20px; border: 1px solid var(--line);
+    border-radius: 10px; background: #fafbfd;
+  }
+  .contact strong { color: var(--aepu-green); }
+  footer {
+    text-align: center; color: var(--muted); font-size: 13px;
+    padding: 26px 20px 0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ink: #e7ecf3; --muted: #93a0b2; --line: #2a3342;
+      --bg: #0f1622; --card: #16202e;
+    }
+    .summary { background: #12233c; }
+    code { background: #22303f; }
+  }
+</style>
+</head>
+<body>
+  <header class="hero">
+    <div class="inner">
+      <h1>AEPU Link — Privacy Policy</h1>
+      <p>Configure Nedap AEpu access controllers over a wired link</p>
+      <span class="badge">Effective date: 12 July 2026</span>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <main>
+      <p class="summary">
+        AEPU Link does not collect any personal data. It has no analytics, no
+        advertising, and shares nothing with any third party. Everything you
+        enter stays on your device and is sent only to the controller you
+        connect to.
+      </p>
+
+      <p>
+        AEPU Link (“the app”) is a professional field tool for configuring Nedap
+        AEpu access-control controllers. This policy explains what the app does
+        and does not do with information.
+      </p>
+
+      <h2>Information we collect</h2>
+      <p>
+        <strong>None.</strong> The app does not collect, transmit, or store any
+        personal data about you on our servers — we operate no servers that
+        receive your data. The app has no user accounts, no sign-in, and no
+        telemetry.
+      </p>
+
+      <h2>Information you enter, and where it goes</h2>
+      <p>To do its job, the app handles some information locally on your device:</p>
+      <ul>
+        <li>
+          <strong>Controller connection details and credentials.</strong> To
+          configure a controller the app connects to it over SSH (the
+          controller's own address on the directly connected ethernet link, and
+          its login — a Nedap AEpu default of <code>root</code> /
+          <code>grolle</code> unless you change it). These are used only to open
+          that connection and are sent only to the controller you are connecting
+          to. They are not sent anywhere else.
+        </li>
+        <li>
+          <strong>Controller configuration values.</strong> The settings you view
+          and edit (network, miscellaneous, advanced, security, host table,
+          wizard inputs) are read from and written to the controller you are
+          connected to. They stay on your device and on that controller.
+        </li>
+        <li>
+          <strong>VPN profiles.</strong> When you deploy a VPN profile, the
+          profile comes from a file you provide or from a Cryptshare transfer you
+          start yourself, and is applied to your controller. The app does not
+          upload it anywhere else.
+        </li>
+        <li>
+          <strong>Firmware images.</strong> Firmware you apply is uploaded from
+          your device to your controller over the wired link. It is not sent to
+          any third party.
+        </li>
+      </ul>
+      <p>
+        The app stores what it needs to function (such as recently used
+        connection details and in-progress configuration) locally on your device
+        using standard Android storage. Uninstalling the app removes this local
+        data from the app's private storage (see <strong>Data deletion</strong>
+        below for a note on Android's optional device backup).
+      </p>
+
+      <h2>Cryptshare downloads</h2>
+      <p>
+        The app can download a VPN profile from a <strong>Cryptshare</strong>
+        transfer. This happens <strong>only when you initiate it</strong>, and
+        only against a transfer you already have access to. The app acts as a
+        client to fetch a file you asked for; the transfer service is operated by
+        Cryptshare / the party who sent you the transfer, under their own terms.
+        AEPU Link sends no personal data of yours to that service beyond what is
+        needed to retrieve the file you requested.
+      </p>
+
+      <h2>Third parties and analytics</h2>
+      <ul>
+        <li>No analytics or crash-reporting SDKs.</li>
+        <li>No advertising.</li>
+        <li>No data brokers, no data selling, no data sharing.</li>
+      </ul>
+
+      <h2>Network connections the app makes</h2>
+      <ul>
+        <li>
+          <strong>To your controller</strong> over the directly connected
+          ethernet link (SSH), to configure it.
+        </li>
+        <li>
+          <strong>To a Cryptshare transfer</strong>, only when you start a
+          download.
+        </li>
+      </ul>
+      <p>
+        The app does not “phone home” to Nedap or to any AEPU Link backend —
+        there is no such backend.
+      </p>
+
+      <h2>Permissions and why they are used</h2>
+      <ul>
+        <li>
+          <strong>Network access, network-state and Wi-Fi-multicast
+          permissions</strong> (<code>INTERNET</code>,
+          <code>ACCESS_NETWORK_STATE</code>, <code>CHANGE_NETWORK_STATE</code>,
+          <code>CHANGE_WIFI_MULTICAST_STATE</code>): to reach and discover the
+          controller on the connected network or ethernet link.
+        </li>
+        <li>
+          <strong>Nearby devices</strong> (<code>NEARBY_WIFI_DEVICES</code>): to
+          scan the local network for the controller — the same permission
+          network-scanner apps use. It is declared <code>neverForLocation</code>,
+          so it is not used to derive your location, and it is not used to collect
+          any data about you. You are asked to allow it so Discovery can find
+          controllers.
+        </li>
+        <li>
+          <strong>Notifications</strong> (<code>POST_NOTIFICATIONS</code>): so the
+          “do not disconnect” notification is shown during a firmware upgrade.
+          Asked for only when a firmware flash begins; denying it does not break
+          the upgrade.
+        </li>
+        <li>
+          <strong>Foreground service / wake lock</strong>
+          (<code>FOREGROUND_SERVICE</code>,
+          <code>FOREGROUND_SERVICE_DATA_SYNC</code>, <code>WAKE_LOCK</code>): to
+          keep a long firmware upload and the controller's migration reboot
+          running if the screen sleeps or the app goes to the background.
+        </li>
+      </ul>
+      <p>None of these permissions are used to collect data about you.</p>
+
+      <h2>Data security</h2>
+      <p>
+        Connections to the controller use SSH, so credentials and configuration
+        are <strong>encrypted in transit</strong> between your device and the
+        controller. Because no data leaves your device except to your own
+        controller (and to a Cryptshare transfer you start), there is no
+        server-side store of your data to secure.
+      </p>
+
+      <h2>Children</h2>
+      <p>
+        AEPU Link is a professional utility for installers and engineers. It is
+        not directed at children and collects no data from anyone.
+      </p>
+
+      <h2>Data deletion</h2>
+      <p>
+        The app collects no personal data, so there is nothing for us to delete
+        on your behalf. Any local data the app keeps on your device lives in the
+        app's private storage and is removed when you uninstall the app, except
+        that Android's own optional <strong>Auto Backup</strong> feature may
+        copy some of that private data (for example, a staged imported
+        configuration file) to your personal Google Account as part of your
+        device's backup settings. That backup is controlled by you, not by us,
+        and we cannot access it.
+      </p>
+
+      <h2>Changes to this policy</h2>
+      <p>
+        If this policy changes, the updated version will be published at the same
+        URL with a new effective date.
+      </p>
+
+      <div class="contact">
+        <p style="margin:0 0 4px;"><strong>Contact</strong></p>
+        <p style="margin:0;">
+          Questions about this policy or the app:<br>
+          Bart Vervueren —
+          <a href="mailto:bart.vervueren@nedap.com">bart.vervueren@nedap.com</a>
+        </p>
+      </div>
+    </main>
+    <footer>AEPU Link &middot; Privacy Policy &middot; Effective 12 July 2026</footer>
+  </div>
+</body>
+</html>
